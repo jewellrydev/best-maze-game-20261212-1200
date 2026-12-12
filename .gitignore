@@ -1,0 +1,3 @@
+# local build output only — the entry itself is game/ + screenshots/
+out/
+node_modules/
